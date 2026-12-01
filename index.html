@@ -5,6 +5,9 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <!-- v3 -->
 <link rel="icon" type="image/png" href="Chapeando - Marca/Isotipo V2.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 <script>
 // Aplicar tema antes de renderizar para evitar flash
 (function(){
@@ -15,14 +18,15 @@
 <title>✦ Chapeando.VM — Tienda</title>
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
-body{font-family:Arial,sans-serif;background:#f5f5f5 url('Chapeando - Marca/Fondo.jpg') center/cover no-repeat fixed;color:#222;min-height:100vh;position:relative}
+body{font-family:'Montserrat',Arial,sans-serif;background:#f5f5f5;color:#222;min-height:100vh;position:relative}
+body::before{content:'';position:fixed;inset:0;background:url("Chapeando - Marca/Fondo 3.webp") center/cover no-repeat;opacity:.45;pointer-events:none;z-index:0}
 
 /* HEADER */
-header{position:sticky;top:0;z-index:100;background:#fff;border-bottom:1px solid #ddd;padding:10px 20px}
+header{position:sticky;top:0;z-index:100;background:rgba(255,255,255,0.82);backdrop-filter:blur(8px);-webkit-backdrop-filter:blur(8px);border-bottom:1px solid #ddd;padding:10px 20px}
 .header-inner{max-width:1400px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
 .filters{display:flex;gap:8px;padding:2px 0;flex-wrap:wrap;flex:1 1 100%;order:3}
 @media(min-width:600px){.filters{flex:1 1 auto;order:0}}
-.logo img{height:46px;cursor:pointer}
+.logo img{height:58px}
 .filters::-webkit-scrollbar{display:none}
 .filter-btn{background:#eee;border:none;padding:7px 16px;border-radius:999px;font-size:13px;cursor:pointer;white-space:nowrap;font-family:inherit}
 @media(max-width:500px){.filter-btn{padding:5px 12px;font-size:12px}}
@@ -219,8 +223,8 @@ html:not(.dark) .card-overlay-price .price-symbol{color:#4ade80}
 @media(min-width:600px){.card-overlay{padding:10px 12px 0}}
 @media(min-width:600px){.card-overlay-title{font-size:13px}}
 @media(min-width:600px){.card-overlay-btns{padding:0 0 12px}}
-.card-btn-cart{width:24px;height:24px;border-radius:50%;border:none;cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:absolute;top:8px;right:8px;z-index:5;overflow:hidden;padding:0;background:rgba(0,0,0,.55);backdrop-filter:blur(4px);transition:background .2s,transform .2s}
-.card-btn-cart:hover{background:rgba(0,0,0,.8);transform:scale(1.1)}
+.card-btn-cart{width:34px;height:34px;border-radius:50%;border:1.5px solid rgba(255,255,255,0.85);cursor:pointer;display:flex;align-items:center;justify-content:center;flex-shrink:0;position:absolute;top:8px;right:8px;z-index:5;padding:0;background:transparent;backdrop-filter:blur(4px);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.2);transition:border-color .2s,transform .15s,background .2s}
+.card-btn-cart:hover{background:rgba(255,255,255,0.15);border-color:#fff;transform:scale(1.1)}
 .card-btn-detail{background:#25d366;border:none;cursor:pointer;padding:0 10px;height:34px;border-radius:10px;font-size:12px;font-weight:700;color:#fff;font-family:inherit;display:flex;align-items:center;justify-content:center;box-shadow:0 2px 8px rgba(37,211,102,.35);white-space:nowrap;width:100%;transition:background .18s}
 .card-btn-detail:hover{background:#1ebe5a}
 @media(min-width:600px){.card-btn-detail{height:38px;font-size:13px}}
@@ -407,8 +411,8 @@ html.dark .filter-sep{color:#444}
 html.dark .cart-btn{color:#e8e8e8}
 html.dark .card{background:#1a1a1a}
 html.dark .card:hover{box-shadow:0 10px 32px rgba(0,0,0,.6)}
-html.dark .card-btn-cart{background:rgba(0,0,0,.55)}
-html.dark .card-btn-cart:hover{background:rgba(0,0,0,.8)}
+html.dark .card-btn-cart{background:transparent;border-color:rgba(255,255,255,0.85);color:#fff}
+html.dark .card-btn-cart:hover{background:rgba(255,255,255,0.15);border-color:#fff}
 html.dark .modal-box{background:#1a1a1a;border:1px solid #2a2a2a}
 html.dark .modal-cat{color:#888;background:#252525}
 html.dark .modal-id{color:#666}
@@ -490,6 +494,431 @@ html.dark .card-skeleton .sk-img{background:linear-gradient(90deg,#2a2a2a 25%,#3
 html.dark .card-skeleton .sk-line{background:linear-gradient(90deg,#2a2a2a 25%,#333 50%,#2a2a2a 75%);background-size:800px 100%}
 /* grid--home skeletons en 1:1 */
 #grid.grid--home .card-skeleton .sk-img{aspect-ratio:1/1}
+
+/* ── FONDO AZUL: transparencias ── */
+body{background:#0a0f1a!important}
+body::before{content:'';position:fixed;inset:0;background:url("Chapeando - Marca/Fondo.jpg") center/cover no-repeat;opacity:.5;pointer-events:none;z-index:0}
+html.dark body{background:#0a0f1a!important}
+
+/* header */
+header{background:rgba(10,15,26,.7)!important;backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(255,255,255,.1)!important}
+html.dark header{background:rgba(10,15,26,.7)!important;border-bottom-color:rgba(255,255,255,.07)!important}
+
+/* filtros */
+.filter-btn{background:rgba(255,255,255,.1)!important;color:#eee!important;border:1px solid rgba(255,255,255,.12)!important}
+.filter-btn:hover{background:rgba(255,255,255,.2)!important;color:#fff!important}
+.filter-btn.active{background:rgba(255,255,255,.88)!important;color:#111!important}
+.filter-sep{color:rgba(255,255,255,.3)!important}
+.cart-btn{color:#fff!important}
+
+/* cat-bar */
+.cat-bar{background:rgba(0,0,0,.35)!important}
+
+/* sets */
+.set-card{background:rgba(10,15,26,.6)!important;backdrop-filter:blur(4px)}
+.sets-bar-title{color:#aaa!important}
+
+/* todos panel */
+.todos-cat-item{background:rgba(0,0,0,.4)!important}
+.todos-cat-title{color:#f0f0f0!important}
+.todos-cat-ver-mas{color:#e74c3c!important}
+.todos-sep{background:rgba(255,255,255,.08)!important}
+
+/* themes menu */
+.themes-menu-item{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.12)!important;color:#f0f0f0!important}
+.themes-menu-item:hover{background:rgba(255,255,255,.16)!important}
+.themes-menu-thumb{background:rgba(255,255,255,.08)!important}
+
+/* tipo selector */
+.tipo-btn{color:#aaa!important}
+.tipo-btn.active{color:#fff!important;border-bottom-color:#fff!important}
+
+/* cat view */
+.cat-view-back{background:rgba(255,255,255,.1)!important}
+.cat-view-back:hover{background:rgba(255,255,255,.18)!important}
+.cat-view-title{color:#f0f0f0!important}
+
+/* envío banner */
+.envio-banner{background:rgba(5,46,22,.4)!important;border-color:rgba(22,101,52,.5)!important;color:#ccc!important}
+.envio-banner strong{color:#4ade80!important}
+
+/* envío section */
+.envio-section{background:rgba(10,15,26,.5)!important;border-top-color:rgba(255,255,255,.08)!important}
+.envio-title{color:#aaa!important}
+.envio-opt{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.1)!important}
+.envio-opt.selected{border-color:rgba(255,255,255,.5)!important;background:rgba(255,255,255,.12)!important}
+.envio-opt-label{color:#f0f0f0!important}
+.envio-input{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.12)!important;color:#f0f0f0!important}
+.envio-input::placeholder{color:rgba(255,255,255,.3)!important}
+
+/* paginación / ver más */
+.page-btn{background:rgba(255,255,255,.12)!important;color:#fff!important}
+.page-btn:hover:not(:disabled){background:rgba(255,255,255,.22)!important}
+.page-btn:disabled{background:rgba(255,255,255,.05)!important;color:rgba(255,255,255,.25)!important}
+.page-info{color:#aaa!important}
+.ver-mas-btn{background:rgba(255,255,255,.12)!important;color:#fff!important}
+.ver-mas-btn:hover{background:rgba(255,255,255,.22)!important}
+
+/* section block */
+.section-block-title{color:#f0f0f0!important;border-bottom-color:rgba(255,255,255,.1)!important}
+
+/* cards */
+.card{background:rgba(255,255,255,.07)!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.1)!important}
+.card-overlay{background:transparent!important}
+html:not(.dark) .card-overlay{background:transparent!important}
+
+/* modal */
+.modal-box{background:rgba(18,24,40,.96)!important;border:1px solid rgba(255,255,255,.1)!important}
+.modal-left{background:rgba(0,0,0,.5)!important}
+.gallery-thumb{background:rgba(0,0,0,.3)!important}
+.modal-title{color:#f0f0f0!important}
+.modal-price-big{color:#fff!important}
+.modal-cat{color:#aaa!important;background:rgba(255,255,255,.08)!important}
+.modal-id{color:#888!important}
+.modal-btn-close{background:rgba(255,255,255,.12)!important;color:#ccc!important}
+.modal-btn-close:hover{background:rgba(255,255,255,.22)!important}
+.size-chip{border-color:rgba(255,255,255,.15)!important;background:rgba(255,255,255,.06)!important;color:#ccc!important}
+.size-chip:hover{border-color:rgba(255,255,255,.5)!important;color:#fff!important}
+.size-chip.active{border-color:#fff!important;background:rgba(255,255,255,.9)!important;color:#111!important}
+.qty-ctrl{border-color:rgba(255,255,255,.15)!important}
+.qty-btn{background:rgba(255,255,255,.07)!important;color:#f0f0f0!important}
+.qty-btn:hover{background:rgba(255,255,255,.14)!important}
+.qty-num{color:#f0f0f0!important}
+.spec{background:rgba(255,255,255,.06)!important;border-color:rgba(255,255,255,.1)!important}
+.spec-label{color:#888!important}
+.spec-val{color:#e0e0e0!important}
+.btn-gray{background:rgba(255,255,255,.1)!important;color:#f0f0f0!important}
+.btn-gray:hover{background:rgba(255,255,255,.18)!important}
+
+/* carrito */
+#cart-panel{background:rgba(12,18,32,.97)!important}
+.cart-head{border-bottom-color:rgba(255,255,255,.08)!important}
+.cart-head h3{color:#f0f0f0!important}
+.cart-xbtn{color:#666!important}
+.cart-foot{background:rgba(0,0,0,.2)!important;border-top-color:rgba(255,255,255,.08)!important}
+.cart-tot{background:rgba(255,255,255,.07)!important;color:#aaa!important}
+.cart-tot span:last-child{color:#f0f0f0!important}
+.cart-item{background:rgba(255,255,255,.05)!important;border-color:rgba(255,255,255,.08)!important}
+.ci-title{color:#f0f0f0!important}
+.ci-sub{color:#666!important}
+.qbtn{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.1)!important;color:#e0e0e0!important}
+.qnum{color:#f0f0f0!important}
+
+/* toast */
+#toast{background:rgba(10,15,26,.92)!important;backdrop-filter:blur(8px)}
+
+/* about */
+.about-box{background:rgba(12,18,32,.97)!important}
+.about-title{color:#f0f0f0!important}
+.about-subtitle{color:#888!important}
+.about-text{color:#aaa!important}
+.about-close{background:rgba(255,255,255,.08)!important;color:#888!important}
+.about-close:hover{background:rgba(255,255,255,.15)!important}
+.about-badge{background:rgba(255,255,255,.07)!important;color:#ccc!important}
+.about-divider{border-top-color:rgba(255,255,255,.08)!important}
+.about-section-title{color:#666!important}
+
+/* ig gallery */
+.ig-item{background:rgba(255,255,255,.05)!important}
+.ig-nav{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.1)!important;color:#ccc!important}
+.ig-nav:hover{background:rgba(255,255,255,.15)!important}
+
+/* ── CARD HORIZONTAL (imagen izq, info der) ── */
+.card--horiz{flex-direction:row!important;align-items:stretch!important;min-height:100px}
+.card-horiz-img{flex:0 0 100px;position:relative;padding:8px 0 8px 8px!important;background:transparent!important}
+@media(min-width:600px){.card-horiz-img{flex:0 0 110px}}
+.card-horiz-img img.card-img-main{width:100%!important;height:100%!important;object-fit:cover!important;display:block!important;border-radius:8px!important}
+.card-horiz-info{flex:1;display:flex;flex-direction:column;justify-content:space-between;padding:8px 10px 10px 8px!important;min-width:0}
+.card--horiz .card-overlay-title{font-size:11px!important;white-space:normal!important;line-height:1.3!important}
+.card--horiz .card-overlay-sub{font-size:9px!important;color:rgba(255,255,255,.5)!important;margin-top:2px!important}
+.card--horiz .card-overlay-price{font-size:13px!important;margin-top:4px!important;font-weight:800!important}
+.card--horiz .card-overlay-btns{margin-top:6px!important;padding:0!important}
+.card--horiz .card-btn-detail{height:26px!important;font-size:9px!important;padding:0 10px!important}
+.card--horiz .card-btn-cart{top:6px!important;right:6px!important}
+
+/* ── GRID: masonry 2 col móvil, 4 col desktop ── */
+#grid.grid:not(.grid--home):not(.grid--imanes){
+  column-count:2!important;
+  column-gap:8px!important;
+  display:block!important;
+}
+@media(min-width:900px){
+  #grid.grid:not(.grid--home):not(.grid--imanes){column-count:4!important}
+}
+
+/* todas las cards */
+#grid.grid:not(.grid--home):not(.grid--imanes) .card{
+  break-inside:avoid!important;
+  margin-bottom:8px!important;
+  border-radius:14px!important;
+  overflow:hidden!important;
+  display:flex!important;
+  width:100%!important;
+}
+
+/* ── CARD VERTICAL: imagen 3:4, card crece con la imagen ── */
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz){
+  flex-direction:column!important;
+  aspect-ratio:unset!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-img-wrap{
+  padding:8px 8px 0!important;
+  background:transparent!important;
+  flex-shrink:0!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-img-wrap > div{
+  border-radius:8px!important;
+  overflow:hidden!important;
+  width:100%!important;
+  aspect-ratio:3 / 4!important;
+  background:transparent!important;
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-img-wrap img.card-img-main{
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  display:block!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-overlay{
+  flex:0 0 auto!important;
+  padding:7px 9px 9px!important;
+}
+
+/* textos vertical */
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-overlay-title{font-size:11px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-overlay-sub{font-size:9px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-overlay-price{font-size:13px!important;margin-top:3px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-btn-detail{height:26px!important;font-size:9px!important;padding:0 10px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card:not(.card--horiz) .card-btn-cart--overlay{height:24px!important;font-size:9px!important;margin-bottom:4px!important}
+
+/* ── CARD HORIZONTAL: proporción 2:1, imagen 1:1 ── */
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz{
+  flex-direction:row!important;
+  aspect-ratio:2 / 1!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-horiz-img{
+  flex:0 0 auto!important;
+  width:38%!important;
+  padding:8px 0 8px 8px!important;
+  background:transparent!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-horiz-img img.card-img-main{
+  width:100%!important;
+  height:100%!important;
+  object-fit:contain!important;
+  border-radius:8px!important;
+  aspect-ratio:1 / 1!important;
+  display:block!important;
+  background:transparent!important;
+}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-horiz-info{
+  flex:1!important;
+  padding:7px 8px 8px!important;
+  display:flex!important;
+  flex-direction:column!important;
+  justify-content:space-between!important;
+  min-width:0!important;
+}
+
+/* textos horizontal */
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-overlay-title{font-size:10px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-overlay-sub{font-size:9px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-overlay-price{font-size:12px!important;margin-top:2px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-btn-detail{height:22px!important;font-size:9px!important;padding:0 8px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-btn-cart--overlay{height:20px!important;font-size:9px!important;margin-bottom:3px!important}
+
+/* carrito reubicado encima del botón Comprar */
+.card-btn-cart--overlay{position:static!important;top:unset!important;right:unset!important;width:100%!important;height:28px!important;border-radius:8px!important;background:rgba(255,255,255,.08)!important;border:1px solid rgba(255,255,255,.15)!important;margin-bottom:5px!important;font-size:9px!important;font-weight:600!important;color:#fff!important;display:flex!important;align-items:center!important;justify-content:center!important;gap:5px!important;padding:0 10px!important;letter-spacing:.04em!important;text-transform:uppercase!important;font-family:'Inter',sans-serif!important}
+.card-btn-cart--overlay:hover{background:rgba(255,255,255,.15)!important;transform:none!important}
+.card-overlay-btns{flex-direction:column!important;align-items:stretch!important;gap:0!important;padding-bottom:9px!important}
+
+/* más espacio lateral */
+main{padding:12px 20px!important}
+@media(min-width:600px){main{padding:20px 40px!important}}
+
+/* ── CARDS: minimalista con fondo transparente ── */
+.card{background:rgba(15,32,56,.55)!important;backdrop-filter:blur(12px)!important;-webkit-backdrop-filter:blur(12px)!important;border:1px solid rgba(255,255,255,.15)!important;border-radius:16px!important}
+.card:hover{box-shadow:0 8px 32px rgba(0,0,0,.5)!important;border-color:rgba(255,255,255,.25)!important}
+.card-overlay{background:transparent!important;padding:10px 12px 12px!important}
+html:not(.dark) .card-overlay{background:transparent!important}
+
+/* imagen sin padding extra */
+.card-img-wrap{padding:0!important;background:transparent!important}
+.card-img-wrap > div{border-radius:16px 16px 0 0!important;background:transparent!important;overflow:visible!important}
+
+/* título */
+.card-overlay-title{font-size:14px!important;font-weight:700!important;color:#FFFFFF!important;line-height:1.2!important;font-family:'Inter',sans-serif!important}
+html:not(.dark) .card-overlay-title{color:#FFFFFF!important}
+
+/* dimensiones */
+.card-overlay-sub{font-size:11px!important;color:#94A3B8!important;margin-top:2px!important;font-weight:400!important;font-family:'Inter',sans-serif!important}
+
+/* precio */
+.card-overlay-price{font-size:15px!important;font-weight:700!important;color:#FFFFFF!important;margin-top:6px!important;letter-spacing:-.3px!important;line-height:1.1!important;font-family:'Inter',sans-serif!important}
+.card-overlay-price .price-symbol{color:#FFFFFF!important;font-size:15px!important;font-weight:700!important;vertical-align:baseline!important;line-height:1!important;margin-right:1px!important}
+html:not(.dark) .card-overlay-price{color:#FFFFFF!important}
+html:not(.dark) .card-overlay-price .price-symbol{color:#FFFFFF!important}
+
+/* botón Comprar */
+.card-btn-detail{background:#F4B446!important;border:none!important;color:#142030!important;font-size:10px!important;font-weight:800!important;letter-spacing:.04em!important;text-transform:uppercase!important;border-radius:8px!important;height:32px!important;box-shadow:none!important;padding:0 14px!important;font-family:'Inter',sans-serif!important}
+.card-btn-detail:hover{background:#e0a030!important;color:#142030!important}
+
+/* ajuste horizontal */
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-overlay-title{font-size:13px!important}
+#grid.grid:not(.grid--home):not(.grid--imanes) .card--horiz .card-overlay-price{font-size:14px!important}
+
+/* header / filtros */
+.filter-btn.active{background:rgba(255,255,255,.9)!important;color:#111!important}
+.filter-btn{background:rgba(255,255,255,.12)!important;color:#eee!important;border:1px solid rgba(255,255,255,.1)!important}
+.filter-btn:hover{background:rgba(255,255,255,.2)!important}
+html.dark .filter-btn{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.1)!important;color:#ccc!important}
+html.dark .filter-btn.active{background:rgba(255,255,255,.85)!important;color:#111!important}
+.cart-btn{color:#fff!important}
+html.dark .cart-btn{color:#fff!important}
+
+/* cat-bar */
+.cat-bar{background:rgba(0,0,0,.3)!important}
+html.dark .cat-bar{background:rgba(0,0,0,.3)!important}
+
+/* sets */
+.set-card{background:rgba(0,0,0,.35)!important;backdrop-filter:blur(4px)}
+html.dark .set-card{background:rgba(0,0,0,.35)!important}
+.sets-bar-title{color:#ccc!important}
+html.dark .sets-bar-title{color:#aaa!important}
+
+/* todos panel */
+.todos-cat-item{background:rgba(0,0,0,.3)!important}
+.todos-cat-title{color:#f0f0f0!important}
+html.dark .todos-cat-title{color:#f0f0f0!important}
+.todos-sep{background:rgba(255,255,255,.08)!important}
+html.dark .todos-sep{background:rgba(255,255,255,.06)!important}
+html.dark .todos-cat-ver-mas{color:#e74c3c!important}
+
+/* themes menu */
+.themes-menu-item{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.12)!important;color:#f0f0f0!important}
+.themes-menu-item:hover{background:rgba(255,255,255,.18)!important}
+.themes-menu-thumb{display:none!important}
+.themes-menu-item{gap:0!important;padding:6px 16px!important}
+html.dark .themes-menu-item{background:rgba(0,0,0,.25)!important;border-color:rgba(255,255,255,.08)!important;color:#f0f0f0!important}
+html.dark .themes-menu-item:hover{background:rgba(0,0,0,.4)!important}
+html.dark .themes-menu-thumb{display:none!important}
+
+/* tipo selector */
+.tipo-btn{color:#aaa!important}
+.tipo-btn.active{color:#fff!important;border-bottom-color:#fff!important}
+html.dark .tipo-btn{color:#666!important}
+html.dark .tipo-btn.active{color:#f0f0f0!important;border-bottom-color:#f0f0f0!important}
+
+/* cat view */
+html.dark .cat-view-back{background:rgba(255,255,255,.08)!important}
+html.dark .cat-view-back:hover{background:rgba(255,255,255,.15)!important}
+
+/* envío banner */
+.envio-banner{background:rgba(240,253,244,.12)!important;border-color:rgba(209,250,229,.25)!important;color:#ccc!important}
+.envio-banner strong{color:#4ade80!important}
+html.dark .envio-banner{background:rgba(5,46,22,.4)!important;border-color:rgba(22,101,52,.5)!important}
+html.dark .envio-banner strong{color:#4ade80!important}
+
+/* envío section */
+.envio-section{background:rgba(255,255,255,.06)!important;border-top-color:rgba(255,255,255,.08)!important}
+html.dark .envio-section{background:rgba(0,0,0,.2)!important;border-top-color:rgba(255,255,255,.05)!important}
+.envio-opt{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.12)!important}
+.envio-opt.selected{border-color:rgba(255,255,255,.6)!important;background:rgba(255,255,255,.14)!important}
+html.dark .envio-opt{background:rgba(0,0,0,.2)!important;border-color:rgba(255,255,255,.08)!important}
+html.dark .envio-opt.selected{border-color:rgba(255,255,255,.5)!important;background:rgba(255,255,255,.1)!important}
+.envio-input{background:rgba(255,255,255,.1)!important;border-color:rgba(255,255,255,.15)!important;color:#f0f0f0!important}
+.envio-input::placeholder{color:rgba(255,255,255,.35)!important}
+html.dark .envio-input{background:rgba(0,0,0,.25)!important;border-color:rgba(255,255,255,.1)!important}
+
+/* paginación / ver más */
+.page-btn{background:rgba(255,255,255,.15)!important;color:#fff!important}
+.page-btn:hover:not(:disabled){background:rgba(255,255,255,.25)!important}
+.page-btn:disabled{background:rgba(255,255,255,.06)!important;color:rgba(255,255,255,.3)!important}
+html.dark .page-btn{background:rgba(255,255,255,.12)!important;color:#f0f0f0!important}
+html.dark .page-btn:hover:not(:disabled){background:rgba(255,255,255,.2)!important}
+html.dark .page-btn:disabled{background:rgba(255,255,255,.04)!important;color:rgba(255,255,255,.2)!important}
+.ver-mas-btn{background:rgba(255,255,255,.15)!important;color:#fff!important}
+.ver-mas-btn:hover{background:rgba(255,255,255,.25)!important}
+html.dark .ver-mas-btn{background:rgba(255,255,255,.12)!important;color:#f0f0f0!important}
+
+/* section block */
+.section-block-title{color:#f0f0f0!important;border-bottom-color:rgba(255,255,255,.1)!important}
+html.dark .section-block-title{color:#f0f0f0!important;border-bottom-color:rgba(255,255,255,.07)!important}
+
+/* cards — mantienen fondo transparente */
+.card{background:rgba(255,255,255,.07)!important;backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px);border:1px solid rgba(255,255,255,.1)!important}
+.card-overlay{background:transparent!important}
+html:not(.dark) .card-overlay{background:transparent!important}
+html.dark .card{background:rgba(255,255,255,.07)!important}
+
+/* modal left */
+.modal-left{background:rgba(0,0,0,.5)!important}
+.gallery-thumb{background:rgba(0,0,0,.3)!important}
+
+/* size chip activo */
+.size-chip.active{background:rgba(255,255,255,.9)!important;border-color:rgba(255,255,255,.9)!important;color:#111!important}
+html.dark .size-chip{background:rgba(255,255,255,.05)!important;border-color:rgba(255,255,255,.12)!important}
+html.dark .size-chip.active{background:rgba(255,255,255,.88)!important;color:#111!important}
+
+/* qty */
+.qty-btn{background:rgba(255,255,255,.08)!important}
+.qty-btn:hover{background:rgba(255,255,255,.16)!important}
+html.dark .qty-btn{background:rgba(255,255,255,.05)!important}
+html.dark .qty-btn:hover{background:rgba(255,255,255,.1)!important}
+
+/* specs */
+.spec{background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.1)!important}
+html.dark .spec{background:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.07)!important}
+
+/* botones modal */
+.btn-gray{background:rgba(255,255,255,.12)!important;color:#f0f0f0!important}
+.btn-gray:hover{background:rgba(255,255,255,.2)!important}
+html.dark .btn-gray{background:rgba(255,255,255,.08)!important;color:#e0e0e0!important}
+html.dark .btn-gray:hover{background:rgba(255,255,255,.14)!important}
+
+/* modal box */
+.modal-box{background:rgba(240,240,245,.95)!important}
+html.dark .modal-box{background:rgba(18,18,28,.96)!important;border-color:rgba(255,255,255,.08)!important}
+html.dark .modal-cat{background:rgba(255,255,255,.07)!important}
+html.dark .modal-btn-close{background:rgba(255,255,255,.1)!important}
+html.dark .modal-btn-close:hover{background:rgba(255,255,255,.2)!important}
+
+/* carrito panel */
+#cart-panel{background:rgba(245,245,250,.97)!important}
+html.dark #cart-panel{background:rgba(18,18,28,.97)!important;border-left-color:rgba(255,255,255,.07)!important}
+.cart-head{border-bottom-color:rgba(255,255,255,.08)!important}
+html.dark .cart-head h3{color:#f0f0f0!important}
+.cart-foot{background:rgba(255,255,255,.06)!important;border-top-color:rgba(255,255,255,.08)!important}
+html.dark .cart-foot{background:rgba(0,0,0,.15)!important}
+.cart-tot{background:rgba(255,255,255,.1)!important}
+html.dark .cart-tot{background:rgba(0,0,0,.2)!important}
+.cart-item{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.1)!important}
+html.dark .cart-item{background:rgba(255,255,255,.04)!important;border-color:rgba(255,255,255,.07)!important}
+.qbtn{background:rgba(255,255,255,.12)!important;border-color:rgba(255,255,255,.15)!important}
+html.dark .qbtn{background:rgba(255,255,255,.07)!important;border-color:rgba(255,255,255,.1)!important}
+
+/* toast */
+#toast{background:rgba(10,15,30,.92)!important;backdrop-filter:blur(8px)}
+html.dark #toast{background:rgba(230,230,240,.95)!important;color:#111!important}
+
+/* about box */
+.about-box{background:rgba(245,245,250,.97)!important}
+html.dark .about-box{background:rgba(18,18,28,.97)!important;border-color:rgba(255,255,255,.07)!important}
+.about-close{background:rgba(255,255,255,.12)!important}
+html.dark .about-close{background:rgba(255,255,255,.07)!important}
+html.dark .about-close:hover{background:rgba(255,255,255,.14)!important}
+
+/* ig gallery */
+html.dark .ig-item{background:rgba(255,255,255,.05)!important}
+html.dark .ig-nav{background:rgba(255,255,255,.08)!important;border-color:rgba(255,255,255,.1)!important}
+html.dark .ig-nav:hover{background:rgba(255,255,255,.15)!important}
+
+/* skeletons */
+html.dark .card-skeleton{background:rgba(255,255,255,.06)!important}
+html.dark .card-skeleton .sk-img,html.dark .card-skeleton .sk-line{background:linear-gradient(90deg,rgba(255,255,255,.04) 25%,rgba(255,255,255,.08) 50%,rgba(255,255,255,.04) 75%)!important;background-size:800px 100%!important}
 </style>
 </head>
 <body>
@@ -499,8 +928,8 @@ html.dark .card-skeleton .sk-line{background:linear-gradient(90deg,#2a2a2a 25%,#
     <div class="logo" onclick="openAbout()">
       <img src="Chapeando - Marca/Logo (Logotipo Principal).png" alt="Chapeando">
     </div>
-    <button onclick="filterCat('all',null)" style="background:none;border:none;cursor:pointer;font-size:12px;font-weight:600;color:#aaa;font-family:inherit;padding:4px 8px;border-radius:999px;transition:color .15s" onmouseover="this.style.color='#111'" onmouseout="this.style.color='#aaa'">Inicio</button>
-    <button onclick="filterCat('catalogo',null)" style="background:none;border:none;cursor:pointer;font-size:12px;font-weight:600;color:#aaa;font-family:inherit;padding:4px 8px;border-radius:999px;transition:color .15s" onmouseover="this.style.color='#111'" onmouseout="this.style.color='#aaa'">Todos los productos</button>
+    <button id="nav-inicio" onclick="filterCat('all',null)" style="background:none;border:none;cursor:pointer;font-size:12px;font-weight:600;color:#aaa;font-family:'Inter',inherit;padding:4px 8px;border-radius:999px;transition:color .15s">Inicio</button>
+    <button id="nav-catalogo" onclick="filterCat('catalogo',null)" style="background:none;border:none;cursor:pointer;font-size:12px;font-weight:600;color:#aaa;font-family:'Inter',inherit;padding:4px 8px;border-radius:999px;transition:color .15s">Todos los productos</button>
     <button class="cart-btn" onclick="openCart()"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg><span id="cart-count">0</span></button>
   </div>
 </header>
@@ -867,6 +1296,7 @@ function renderGrid() {
   requestAnimationFrame(function() {
     requestAnimationFrame(function() {
       g.innerHTML = '';
+      _cardIndex = 0;
       var visible = _gridList.slice(0, _gridLimit);
       visible.forEach(function(item) { appendCard(g, item); });
       syncImanFrames();
@@ -885,6 +1315,7 @@ function renderPage() {
   requestAnimationFrame(function() {
     requestAnimationFrame(function() {
       g.innerHTML = '';
+      _cardIndex = 0;
       var start = _gridPage * _pageSize;
       var end = Math.min(start + _pageSize, _gridList.length);
       _gridList.slice(start, end).forEach(function(item){ appendCard(g, item); });
@@ -923,47 +1354,88 @@ function verMas() {
   }
 }
 
+var _cardIndex = 0;
 function appendCard(g, item) {
+  // Patrón: vertical, vertical, horizontal, horizontal, vertical, vertical...
+  // imanes siempre vertical
+  var isIman = item.cat === 'imanes';
+  var pattern = [0,1,1,0,1,1,0,1,0,1,1,0]; // 0=grande vertical, 1=chica horizontal
+  var isHoriz = !isIman && pattern[_cardIndex % pattern.length] === 1;
+  _cardIndex++;
+
   var d = document.createElement('div');
-    var perfs = item.cat === 'ilustraciones'
-      ? '<div class="perforaciones"><div class="perf perf-tl"></div><div class="perf perf-tr"></div><div class="perf perf-bl"></div><div class="perf perf-br"></div></div>'
-      : '';
+  var perfs = item.cat === 'ilustraciones'
+    ? '<div class="perforaciones"><div class="perf perf-tl"></div><div class="perf perf-tr"></div><div class="perf perf-bl"></div><div class="perf perf-br"></div></div>'
+    : '';
 
-    var img2 = (item.gallery && item.gallery.length > 1) ? item.gallery[1] : null;
-    var imanBg = item.cat === 'imanes' ? '<img src="Imanes/Fondo, Ilustracion, Imanes.jpg" class="card-iman-bg" alt="">' : '';
-    var hasHover = img2 || item.cat === 'imanes';
-    d.className = 'card' + (item.cat === 'imanes' ? ' iman' : '') + (hasHover && item.cat !== 'imanes' ? ' has-hover' : '');
+  var img2 = (item.gallery && item.gallery.length > 1) ? item.gallery[1] : null;
+  var imanBg = item.cat === 'imanes' ? '<img src="Imanes/Fondo, Ilustracion, Imanes.jpg" class="card-iman-bg" alt="">' : '';
+  var hasHover = img2 || item.cat === 'imanes';
+  d.className = 'card'
+    + (isIman ? ' iman' : '')
+    + (hasHover && !isIman ? ' has-hover' : '')
+    + (isHoriz ? ' card--horiz' : '');
 
-    // Subtítulo: dimensiones del tamaño grande (primer size)
-    var subTitle = '';
-    if (item.sizes && item.sizes.length > 0 && item.sizes[0].dims) {
-      subTitle = item.sizes[0].dims;
-    } else if (item.size && item.size !== '-') {
-      subTitle = item.size;
-    } else if (item._calcSize) {
-      subTitle = item._calcSize;
-    }
+  // Subtítulo
+  var subTitle = '';
+  if (item.sizes && item.sizes.length > 0 && item.sizes[0].dims) {
+    subTitle = item.sizes[0].dims;
+  } else if (item.size && item.size !== '-') {
+    subTitle = item.size;
+  } else if (item._calcSize) {
+    subTitle = item._calcSize;
+  }
 
-    // Precio formateado
-    var rawPrice = item._calcPrice || item.price;
-    var priceHtml = '';
-    if (rawPrice && rawPrice !== '-') {
-      var priceStr = String(rawPrice).replace('$','').trim();
-      priceHtml = '<div class="card-overlay-price"><span class="price-symbol">$</span>' + priceStr + '</div>';
-    }
+  // Precio
+  var rawPrice = item._calcPrice || item.price;
+  var priceHtml = '';
+  if (rawPrice && rawPrice !== '-') {
+    var priceStr = String(rawPrice).replace('$','').trim();
+    priceHtml = '<div class="card-overlay-price"><span class="price-symbol">$</span>' + priceStr + '</div>';
+  }
 
-    d.innerHTML = '<div class="card-img-wrap" style="position:relative;padding:8px 8px 0 8px;background:#1a1a1a;flex-shrink:0">'
-      + '<div style="position:relative;overflow:hidden;border-radius:12px;background:#000">'
-      + (item.cat === 'imanes'
-        ? '<div class="iman-wrap"><img src="' + item.img + '" alt="' + item.title + '" loading="lazy"><img class="iman-frame" src="Imanes/Marco para imanes.png" alt=""></div>'
-        : '<img src="' + item.img + '" alt="' + item.title + '" loading="lazy" class="card-img-main">')
-      + (item.cat === 'imanes' ? '<img src="' + item.img + '" alt="" aria-hidden="true" class="card-img-placeholder">' : '')
+  var imgHtml = isIman
+    ? '<div class="iman-wrap"><img src="' + item.img + '" alt="' + item.title + '" loading="lazy"><img class="iman-frame" src="Imanes/Marco para imanes.png" alt=""></div>'
+    : '<img src="' + item.img + '" alt="' + item.title + '" loading="lazy" class="card-img-main">';
+
+  var cartBtn = '<button class="card-btn-cart" title="Agregar al pedido" onclick="event.stopPropagation();quickAddCart(\'' + item.id + '\')">'
+    + '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>'
+    + '</button>';
+
+  var cartBtnOverlay = '<button class="card-btn-cart card-btn-cart--overlay" title="Agregar al pedido" onclick="event.stopPropagation();quickAddCart(\'' + item.id + '\')">'
+    + '<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"/></svg>'
+    + '</button>';
+
+  if (isHoriz) {
+    // Layout horizontal: imagen izquierda, info derecha
+    d.innerHTML = '<div class="card-horiz-img">'
+      + imgHtml
+      + (isIman ? '<img src="' + item.img + '" alt="" aria-hidden="true" class="card-img-placeholder">' : '')
       + imanBg
-      + (img2 ? '<img src="' + img2 + '" alt="' + item.title + '" loading="lazy" class="card-img-hover">' : '')
+      + (img2 ? '<img src="' + img2 + '" alt="" loading="lazy" class="card-img-hover">' : '')
       + perfs
-      + '<button class="card-btn-cart" title="Agregar al pedido" onclick="event.stopPropagation();quickAddCart(\'' + item.id + '\')">'
-      + '<img src="carrito-icono.webp" width="14" height="14" alt="" style="display:block;object-fit:cover">'
-      + '</button>'
+      + '</div>'
+      + '<div class="card-overlay card-horiz-info">'
+      + '<div class="card-overlay-info">'
+      + '<div class="card-overlay-title">' + item.title + '</div>'
+      + '<div class="card-overlay-sub">' + subTitle + '</div>'
+      + priceHtml
+      + '</div>'
+      + '<div class="card-overlay-btns">'
+      + cartBtnOverlay
+      + '<button class="card-btn-detail" onclick="event.stopPropagation();quickWa(\'' + item.id + '\')">'
+      + 'Comprar</button>'
+      + '</div>'
+      + '</div>';
+  } else {
+    // Layout vertical: imagen arriba, info abajo
+    d.innerHTML = '<div class="card-img-wrap" style="position:relative;background:transparent;flex-shrink:0">'
+      + '<div style="position:relative;overflow:visible;border-radius:12px 12px 0 0;background:transparent">'
+      + imgHtml
+      + (isIman ? '<img src="' + item.img + '" alt="" aria-hidden="true" class="card-img-placeholder">' : '')
+      + imanBg
+      + (img2 ? '<img src="' + img2 + '" alt="" loading="lazy" class="card-img-hover">' : '')
+      + perfs
       + '</div>'
       + '</div>'
       + '<div class="card-overlay">'
@@ -973,12 +1445,15 @@ function appendCard(g, item) {
       + priceHtml
       + '</div>'
       + '<div class="card-overlay-btns">'
+      + cartBtnOverlay
       + '<button class="card-btn-detail" onclick="event.stopPropagation();quickWa(\'' + item.id + '\')">'
       + 'Comprar</button>'
       + '</div>'
       + '</div>';
-    d.addEventListener('click', function() { openModal(item); });
-    g.appendChild(d);
+  }
+
+  d.addEventListener('click', function() { openModal(item); });
+  g.appendChild(d);
 }
 
 function syncImanFrames() {
@@ -1010,7 +1485,16 @@ function syncImanFrames() {
 var _activeCat = 'all';
 var _scrollHome = 0; // guarda el scroll al salir de inicio
 
+function setNavActive(cat) {
+  var inicio   = document.getElementById('nav-inicio');
+  var catalogo = document.getElementById('nav-catalogo');
+  if (!inicio || !catalogo) return;
+  inicio.style.color   = cat === 'all'      ? '#F3722C' : 'rgba(255,255,255,.5)';
+  catalogo.style.color = cat === 'catalogo' ? '#F3722C' : 'rgba(255,255,255,.5)';
+}
+
 function filterCat(cat, btn) {
+  setNavActive(cat);
   if (cat === 'all') {
     if (_activeCat === 'all' && _homeRendered) {
       // Ya en inicio → resetear al tope
@@ -2131,6 +2615,7 @@ function precalcTamanios(lista, done) {
 // Renderizar
 precalcTamanios([], function() {
   filterCat('all', null);
+  setNavActive('all');
   // Abrir producto si se entró con un hash
   var hash = window.location.hash.replace('#', '');
   if (hash) {
